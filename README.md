@@ -21,7 +21,8 @@ Repository to keep a track of VST Plugins that are available on Linux
 | | Distortion & Fuzz | - | - |
 | | Saturation | blepfx | [**destruqtor**](https://fx.amee.ee/) |
 | | | Yifeng | **Fire** |
-| | Tape | Sinuslabs | [**Bandbreite**](https://sinuslabs.io/product/bandbreite/) |
+| | Tape | 23DSP | [**23Tape**](https://23dsp.gumroad.com/l/23Tape) |
+| | | Sinuslabs | [**Bandbreite**](https://sinuslabs.io/product/bandbreite/) |
 | | | ChowdhuryDSP | [**CHOWTapeModel**](https://chowdsp.com/products.html) |
 | | Tube | - | - |
 | | Waveshapers | Aspen Instruments | [**Black Diamond Distortion**](https://aspeninstruments.com/plugins/black-diamond-distortion/) |
