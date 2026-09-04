@@ -150,7 +150,7 @@ Repository to keep a track of VST Plugins that are available on Linux
 | TheWaveWarden | [**Odin 2**](https://www.thewavewarden.com/odin2) | Synthesizer |
 | modularsamples.com | [**Oi, Grandad!**](https://modularsamples.com/oi-grandad/) | Granular Synth |
 | James H Ball | [**OSCi Render**](https://github.com/jameshball/osci-render) | Instrument |
-| Sonosaurus | [**PaulXStretch**](https://sonosaurus.com/paulxstretch/) | Time-Stretcher / Instrument |
+| Sonosaurus | [**PaulXStretch**](https://github.com/thesoundsofasun/linux-vsts/releases/download/v1.6.0/paulxstretch-1.6.0-lin.tar.gz) | Time-Stretcher / Instrument |
 | u-he | [**Podolski**](https://u-he.com/products/podolski/) | Virtual Analog Synth |
 | midilab | [**JC-303**](https://github.com/midilab/jc303) | Bassline Synth |
 | Justin Ehrlichman | [**Jdrummer**](https://github.com/Justin-Ehrlichman/Jdrummer) | Drum Machine |
